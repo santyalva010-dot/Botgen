@@ -1,0 +1,23 @@
+{
+    "token": "",
+    "prefix": ".",
+    "webhook": "#35c6fb",
+    "gerador_channel_stock": "",
+    "gerador": [
+        {
+            "name": "free",
+            "cargo": "",
+            "channel": ""
+        },
+        {
+            "name": "boost",
+            "cargo": "",
+            "channel": ""
+        },
+        {
+            "name": "pago",
+            "cargo": "",
+            "channel": ""
+        }
+    ]
+}
